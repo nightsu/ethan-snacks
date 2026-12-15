@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from 'next';
+import Image from 'next/image';
 import type { ReactNode } from 'react';
+import policeFiling from '../police-filing.png';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -24,6 +26,10 @@ export default function Layout({ children }: { children: ReactNode }) {
           <span>© {new Date().getFullYear()} Ethan</span>
           <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">
             京ICP备2026088662号-1
+          </a>
+          <a href="https://beian.mps.gov.cn/#/query/webSearch?code=11010802051750" target="_blank" rel="noopener noreferrer">
+            <Image src={policeFiling} width={18} height={20} alt="" />
+            京公网安备11010802051750号
           </a>
         </footer>
       </body>

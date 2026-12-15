@@ -65,7 +65,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 .project { display: block; }
 .project + .project { margin-top: 64px; }
 .cover { overflow: hidden; border-radius: 8px; background: #deebee; }
-img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 30%; }
+.cover img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 30%; }
 .caption { gap: 24px; margin-top: 26px; }
 h2 { font-size: 26px; font-weight: 600; }
 p { margin-top: 8px; color: #5d655e; font-size: 15px; line-height: 1.75; }
@@ -85,9 +85,13 @@ footer {
   border-top: 1px solid #dcdfd8;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
+  align-items: center;
   color: #636b65;
   font: 12px/1.6 var(--mono);
 }
+
+footer a { display: flex; align-items: center; justify-content: center; gap: 5px; }
+footer a:last-child { justify-self: end; }
 
 @media (max-width: 700px) {
   body { width: calc(100% - 40px); }
@@ -95,10 +99,11 @@ footer {
   h1 { font-size: 22px; gap: 7px; }
   .orange { transform: scale(.78); transform-origin: left; }
   .github { font-size: 12px; }
-  img { aspect-ratio: 5 / 4; object-position: 60% 50%; }
+  .cover img { aspect-ratio: 5 / 4; object-position: 60% 50%; }
   .caption { margin-top: 20px; flex-direction: column; align-items: start; gap: 18px; }
   h2 { font-size: 23px; }
   .visit { flex-direction: row-reverse; gap: 9px; }
   .arrow { width: 34px; height: 34px; font-size: 19px; }
   footer { grid-template-columns: 1fr; gap: 8px; text-align: center; }
+  footer a:last-child { justify-self: center; }
 }
